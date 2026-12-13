@@ -62,7 +62,7 @@ function [Pa_sol, rhoa_sol, j_sol] = cal_RS_wave(W, Pb, Pa_guess,sub)
         % d(j^2)/d(Pa) 
         dj2_dPa_ext = (-1 / (va - vb)) + ...                         % d(j^2)/d(Pa)
                       (-j2 / (va - vb)) * (-1/rhoa^2 * Da);     % d(j^2)/d(Va) * d(Va)/d(Pa)
-        dj2_dPa_imp = (-j2 / (va - vb)) * (-1/rhob^2) * Db_Pa;  % d(j^2)/d(Vb) * d(Vb)/d(rho) * d(rho)/d(Pa)
+        dj2_dPa_imp = (j2 / (va - vb)) * (-1/rhob^2) * Db_Pa;  % d(j^2)/d(Vb) * d(Vb)/d(rho) * d(rho)/d(Pa)
         dj2_dPa = dj2_dPa_ext + dj2_dPa_imp;
 
         % d(rho_a*c_a)^2 / d(P_a) 
