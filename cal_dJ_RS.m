@@ -49,7 +49,7 @@ function dJ = cal_dJ_RS(W, Pb, Pa, sub)
                           
         f1 = dj2dPa - dja2dPa;
         f2 = 1 / (va - vb) *(1- j2/rhob^2* drhodp_b);
-        dPadPb = f2./f1 ;
+        dPadPb = -f2./f1 ;
         djdP_a = dja2dPa./2/ja;
         dJ = -1./ ja *(1+(Pa-Pb)/ja*djdP_a*dPadPb);
 
