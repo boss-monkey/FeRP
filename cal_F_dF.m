@@ -1,6 +1,6 @@
 function [F,dFdp] = cal_F_dF(W_1, p_star,sub)
 %Compute compression branch and its derivatives.
-if nargin < 5
+if nargin < 3
     sub = 0;
 end
 
