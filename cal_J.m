@@ -2,7 +2,7 @@ function J = cal_J(W_1,p1,sub)
 %Calculate the Riemann invariants
 p   = W_1(3,:);
 
-n = 80;
+n = 101;
 t = linspace(0, 1, n)'; 
 P = t * (p1 - p) + p;
 
