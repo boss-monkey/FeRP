@@ -40,7 +40,7 @@ function dJ = cal_dJ_RS(W, Pb, Pa, sub)
         % d(j^2)/d(Pa) (全导数)
         dj2dPa_ext = (-1 / (va - vb)) + ...                         % d(j^2)/d(Pa)
                       (-j2 / (va - vb)) * (-1/rhoa^2 * Da);     % d(j^2)/d(Va) * d(Va)/d(Pa)
-        dj2dPa_imp = (-j2 / (va - vb)) * (-1/rhob^2) * Db_Pa;  % d(j^2)/d(Vb) * d(Vb)/d(rho) * d(rho)/d(Pa)
+        dj2dPa_imp = (j2 / (va - vb)) * (-1/rhob^2) * Db_Pa;  % d(j^2)/d(Vb) * d(Vb)/d(rho) * d(rho)/d(Pa)
         dj2dPa = dj2dPa_ext + dj2dPa_imp;
 
         % d(rho_a*c_a)^2 / d(P_a)
