@@ -53,7 +53,7 @@ W_b_L = W_L;
             JL1 = cal_J(W_L,p_r_L,sub0);
             u_r_L = u_L + JL1;
             W_r_L = [rho_r_L; u_r_L; p_r_L];
-            rho_star_L = cal_rho_isentropic(W_r_L,p_star,sub0);
+            rho_star_L = cal_rho_hugoniot(W_r_L,p_star,sub0);
             S_RS_L = u_r_L - j_r_L/rho_r_L;
             S_L_tail = S_RS_L;
         else
